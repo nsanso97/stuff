@@ -1,0 +1,6 @@
+# Latest releases, newest Python (3.12+ needed for the `type` statement tests)
+robotframework
+robotframework-robocop
+robotcode[languageserver]
+pytest
+typing_extensions

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtualenvs
+.venv*/
+venv/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.robotcode_cache/
+.coverage
+htmlcov/
+
+# Robot Framework output
+output.xml
+log.html
+report.html
+results/
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store

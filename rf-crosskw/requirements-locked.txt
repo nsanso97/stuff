@@ -1,0 +1,8 @@
+# Python 3.10 + Robot Framework 7.1.1 (oldest supported)
+robotframework==7.1.1
+robotframework-robocop==9.4.0
+robotcode[languageserver]==2.8.0
+pytest==9.2.0
+typing_extensions==4.16.0
+ruff==0.17.6
+basedpyright==1.40.2
